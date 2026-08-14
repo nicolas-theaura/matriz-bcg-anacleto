@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matriz BCG — Grupo Anacleto</title>
+<style>
+  :root{
+    --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb;
+    --star:#f59e0b; --star-bg:#fff8e1;
+    --cow:#16a34a; --cow-bg:#e9f7ef;
+    --quest:#2563eb; --quest-bg:#e8f1fe;
+    --dog:#dc2626; --dog-bg:#fdecec;
+  }
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);margin:0;padding:28px;background:#fff}
+  .wrap{max-width:1040px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 2px}
+  .sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+  svg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+  .legend{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:12px 2px 22px}
+  .legend b{color:var(--ink)}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+  th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{background:#f9fafb;font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+  .q{font-weight:700;white-space:nowrap}
+  .q.cow{color:var(--cow)} .q.quest{color:var(--quest)} .q.dog{color:var(--dog)} .q.star{color:var(--star)}
+  .foot{color:var(--muted);font-size:12px;margin-top:16px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Matriz BCG — Grupo Anacleto</h1>
+  <p class="sub">Ubicación de categorías según las respuestas del cliente · relevamiento jun 2026 · Ejes: crecimiento del mercado (vertical) × posición competitiva / participación (horizontal)</p>
+
+  <svg viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+    <!-- Quadrant backgrounds -->
+    <rect x="120" y="70" width="410" height="255" fill="var(--star-bg)"/>
+    <rect x="530" y="70" width="410" height="255" fill="var(--quest-bg)"/>
+    <rect x="120" y="325" width="410" height="255" fill="var(--cow-bg)"/>
+    <rect x="530" y="325" width="410" height="255" fill="var(--dog-bg)"/>
+    <rect x="120" y="70" width="820" height="510" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="530" y1="70" x2="530" y2="580" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="120" y1="325" x2="940" y2="325" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <!-- Quadrant titles -->
+    <text x="138" y="95" font-size="17" font-weight="700" fill="var(--star)">⭐ Estrella</text>
+    <text x="138" y="113" font-size="11" fill="var(--muted)">Alto crecimiento · alta participación</text>
+    <text x="548" y="95" font-size="17" font-weight="700" fill="var(--quest)">❓ Interrogante</text>
+    <text x="548" y="113" font-size="11" fill="var(--muted)">Potencial · baja participación (apostar)</text>
+    <text x="138" y="350" font-size="17" font-weight="700" fill="var(--cow)">🐄 Vaca</text>
+    <text x="138" y="368" font-size="11" fill="var(--muted)">Bajo crecimiento · alta participación (caja)</text>
+    <text x="548" y="350" font-size="17" font-weight="700" fill="var(--dog)">🐕 Perro</text>
+    <text x="548" y="368" font-size="11" fill="var(--muted)">Bajo crecimiento · baja participación</text>
+
+    <!-- Axis labels -->
+    <text x="38" y="325" font-size="13" font-weight="600" fill="var(--ink)" transform="rotate(-90 38 325)" text-anchor="middle">Crecimiento / potencial de la demanda</text>
+    <text x="70" y="90" font-size="11" fill="var(--muted)" text-anchor="middle">Alto</text>
+    <text x="70" y="575" font-size="11" fill="var(--muted)" text-anchor="middle">Bajo</text>
+    <text x="530" y="632" font-size="13" font-weight="600" fill="var(--ink)" text-anchor="middle">Participación / posición competitiva</text>
+    <text x="325" y="612" font-size="11" fill="var(--muted)" text-anchor="middle">Alta (líder / referente)</text>
+    <text x="735" y="612" font-size="11" fill="var(--muted)" text-anchor="middle">Baja (no referente)</text>
+
+    <!-- ESTRELLA note -->
+    <text x="150" y="150" font-size="12.5" fill="#92700a" font-style="italic">Sin estrellas "de manual":</text>
+    <text x="150" y="169" font-size="12.5" fill="#92700a" font-style="italic">el mercado está estable.</text>
+    <text x="150" y="196" font-size="12.5" fill="#92700a">Jugada → defender Vacas</text>
+    <text x="150" y="214" font-size="12.5" fill="#92700a">y hacer crecer Interrogantes.</text>
+
+    <!-- helper: chips -->
+    <!-- VACA chips -->
+    <g>
+      <rect x="140" y="392" rx="9" ry="9" width="205" height="46" fill="#fff" stroke="var(--cow)" stroke-width="2"/>
+      <text x="242" y="414" font-size="13.5" font-weight="700" fill="var(--ink)" text-anchor="middle">Pisos y Revestimientos</text>
+      <text x="242" y="430" font-size="11" fill="var(--muted)" text-anchor="middle">(nacional) · insignia 🔄</text>
+    </g>
+    <g>
+      <rect x="140" y="450" rx="9" ry="9" width="120" height="34" fill="#fff" stroke="var(--cow)" stroke-width="2"/>
+      <text x="200" y="472" font-size="13" font-weight="600" fill="var(--ink)" text-anchor="middle">Griferías 🔄</text>
+    </g>
+    <g>
+      <rect x="272" y="450" rx="9" ry="9" width="140" height="34" fill="#fff" stroke="var(--cow)" stroke-width="2"/>
+      <text x="342" y="472" font-size="13" font-weight="600" fill="var(--ink)" text-anchor="middle">Loza Sanitaria 🔄</text>
+    </g>
+    <g>
+      <rect x="140" y="496" rx="9" ry="9" width="180" height="34" fill="#fff" stroke="var(--cow)" stroke-width="2"/>
+      <text x="230" y="518" font-size="13" font-weight="600" fill="var(--ink)" text-anchor="middle">Instalación Sanitaria 🔄</text>
+    </g>
+    <g>
+      <rect x="330" y="496" rx="9" ry="9" width="185" height="34" fill="#fff" stroke="var(--cow)" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="422" y="513" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle">Pegamentos y Pastinas</text>
+      <text x="422" y="526" font-size="10" fill="var(--muted)" text-anchor="middle">complemento (cross-sell)</text>
+    </g>
+
+    <!-- INTERROGANTE chips -->
+    <g>
+      <rect x="548" y="140" rx="9" ry="9" width="180" height="46" fill="#fff" stroke="var(--quest)" stroke-width="2"/>
+      <text x="638" y="162" font-size="13" font-weight="700" fill="var(--ink)" text-anchor="middle">Pisos importados</text>
+      <text x="638" y="178" font-size="10.5" fill="var(--muted)" text-anchor="middle">alto margen · marca poco conocida</text>
+    </g>
+    <g>
+      <rect x="742" y="140" rx="9" ry="9" width="180" height="46" fill="#fff" stroke="var(--quest)" stroke-width="2"/>
+      <text x="832" y="162" font-size="13" font-weight="700" fill="var(--ink)" text-anchor="middle">Terminaciones</text>
+      <text x="832" y="178" font-size="10.5" fill="var(--muted)" text-anchor="middle">buen margen · falta comunicación</text>
+    </g>
+    <g>
+      <rect x="548" y="200" rx="9" ry="9" width="160" height="34" fill="#fff" stroke="var(--quest)" stroke-width="2"/>
+      <text x="628" y="222" font-size="12.5" font-weight="600" fill="var(--ink)" text-anchor="middle">Electrodomésticos</text>
+    </g>
+    <g>
+      <rect x="722" y="200" rx="9" ry="9" width="110" height="34" fill="#fff" stroke="var(--quest)" stroke-width="2"/>
+      <text x="777" y="222" font-size="12.5" font-weight="600" fill="var(--ink)" text-anchor="middle">Acústico</text>
+    </g>
+    <g>
+      <rect x="548" y="248" rx="9" ry="9" width="185" height="34" fill="#fff" stroke="var(--quest)" stroke-width="2"/>
+      <text x="640" y="270" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle">Equip. de pileta ☀️ · Riego ☀️</text>
+    </g>
+    <text x="548" y="306" font-size="11" fill="#3b5b94" font-style="italic">Categorías nuevas: probar y medir antes de escalar</text>
+
+    <!-- PERRO chips -->
+    <g>
+      <rect x="640" y="430" rx="9" ry="9" width="190" height="46" fill="#fff" stroke="var(--dog)" stroke-width="2"/>
+      <text x="735" y="452" font-size="13.5" font-weight="700" fill="var(--ink)" text-anchor="middle">Calefacción ❄️</text>
+      <text x="735" y="468" font-size="10.5" fill="var(--muted)" text-anchor="middle">estacional · sin presencia digital</text>
+    </g>
+    <text x="640" y="512" font-size="11" fill="#9b2c2c" font-style="italic">Prioridad baja: encender solo en temporada</text>
+  </svg>
+
+  <div class="legend">
+    <span>🔄 <b>Always-On</b> (se vende todo el año)</span>
+    <span>❄️ <b>Estacional invierno</b></span>
+    <span>☀️ <b>Estacional verano/primavera</b></span>
+    <span>— — <b>Complemento</b> (no lleva campaña propia)</span>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Categoría</th><th>Cuadrante</th><th>Por qué (dato del cliente)</th><th>Qué hacer en pauta</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><b>Pisos y Revestimientos</b> (nacional)</td><td class="q cow">🐄 Vaca insignia</td><td>#1 en ventas y facturación, mejor margen (Patagonia Flooring), puerta de entrada de clientes nuevos. #2 del mercado, detrás de Cerámicos La Plata.</td><td>Núcleo Always-On con presupuesto firme. Sostener y disputar el #1.</td></tr>
+      <tr><td><b>Griferías</b></td><td class="q cow">🐄 Vaca</td><td>Referente / posible #1 local (~⅓ del mercado). #2 en ventas.</td><td>Always-On. Sostener liderazgo; base de caja.</td></tr>
+      <tr><td><b>Loza Sanitaria</b></td><td class="q cow">🐄 Vaca</td><td>Referente / posible #1 local (~⅓ del mercado). #3 en ventas.</td><td>Always-On. Sostener liderazgo.</td></tr>
+      <tr><td><b>Instalación Sanitaria</b></td><td class="q cow">🐄 Vaca secundaria</td><td>#2 detrás de Sanicentro. Categoría de entrada y atada al ciclo de obra (inicio de obra).</td><td>Always-On; reforzar en inicio de obra. Usar como entrada + cross-sell.</td></tr>
+      <tr><td><b>Pegamentos y Pastinas</b></td><td class="q cow">🐄 Complemento</td><td>#5 en ventas pero #3 en margen. Compra complementaria a pisos.</td><td>Sin campaña propia: cross-sell y bundles con pisos.</td></tr>
+      <tr><td><b>Pisos importados</b></td><td class="q quest">❓ Interrogante</td><td>Alto margen pero baja rotación: marca sin posicionamiento, el cliente elige lo tradicional.</td><td>Apostar: awareness de marca para instalar el producto.</td></tr>
+      <tr><td><b>Terminaciones</b></td><td class="q quest">❓ Interrogante</td><td>2° mejor margen, pero no sale por falta de comunicación. Casi sin presencia digital, vende en showroom.</td><td>Oportunidad clara: comunicar/exhibir y testear demanda online.</td></tr>
+      <tr><td><b>Electrodomésticos · Acústico · Pileta ☀️ · Riego ☀️</b></td><td class="q quest">❓ Interrogante</td><td>Categorías nuevas para ampliar portafolio y rentabilidad (integralidad).</td><td>Probar de a poco y medir; pileta/riego solo en temporada.</td></tr>
+      <tr><td><b>Calefacción</b> ❄️</td><td class="q dog">🐕 Perro (estacional)</td><td>No son referentes; competidores fuertes (La Plata Clima, Climaplat). Vende en showroom, sin presencia digital.</td><td>Prioridad baja. Encender en invierno; primero darle presencia digital.</td></tr>
+      <tr><td><i>Estrella</i></td><td class="q star">⭐ —</td><td>Sin estrellas "de manual": el mercado está estable en todas las categorías.</td><td>Estrategia global: defender Vacas + convertir Interrogantes.</td></tr>
+    </tbody>
+  </table>
+
+  <p class="foot">
+    Fuente: respuestas de Grupo Anacleto al documento de relevamiento (jun 2026). Eje vertical = crecimiento/potencial de la demanda (Bloque 2). Eje horizontal = posición competitiva / participación de mercado (Bloque 3), enriquecido con los rankings de venta y margen (Bloques 1 y 4). Nota: la posición competitiva es autopercibida por el cliente (sin datos duros de share); conviene validar con data de tienda online y ventas.
+  </p>
+</div>
+</body>
+</html>
